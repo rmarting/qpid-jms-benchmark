@@ -30,7 +30,7 @@
 
 	<properties>
 		<!-- Artemis -->
-		<artemis.version>2.4.0.amq-711002-redhat-1</artemis.version>
+		<artemis.version>2.57.0</artemis.version>
 
 		<jacoco.skip>true</jacoco.skip>
 	</properties>
